@@ -213,6 +213,3 @@ PostgreSQL / SQLite - Docker - AWS S3.
 
 ---
 
-## License
-
-MIT
