@@ -1,0 +1,19 @@
+# Optional: spin up PostgreSQL for FinSight AI.
+# Run:  docker compose up -d
+# Then set DATABASE_URL in your .env to:
+#   postgresql://finsight:finsight@localhost:5432/finsight
+services:
+  postgres:
+    image: postgres:16
+    container_name: finsight-postgres
+    environment:
+      POSTGRES_USER: finsight
+      POSTGRES_PASSWORD: finsight
+      POSTGRES_DB: finsight
+    ports:
+      - "5432:5432"
+    volumes:
+      - finsight_pgdata:/var/lib/postgresql/data
+
+volumes:
+  finsight_pgdata:

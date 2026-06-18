@@ -1,0 +1,24 @@
+# --- Core API ---
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.5
+python-dotenv>=1.0
+
+# --- Database ---
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9          # PostgreSQL driver (SQLite works with no driver)
+
+# --- Data / ML ---
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.3
+xgboost>=2.0                  # fraud classifier (sklearn fallback if absent)
+joblib>=1.3
+ta>=0.11                      # technical indicators
+yfinance>=0.2.40             # live market data
+
+# --- Deep learning (stock LSTM) ---
+tensorflow>=2.15
+
+# --- Optional cloud backup ---
+boto3>=1.34
